@@ -11,23 +11,36 @@ The process object is the global Node.js process object and can be accessed from
 See request and response object below for more details.
 
 - `request`
+ - `request.form`
+ - `request.server`
+ - `request.query`
+ - `request.post.form`
+ - `request.post.files`
+ - `request.cookies`
 
 This represents the HTTP request. It contains all the request information. This includes the headers, URL, query string, post data and server information.
 This object is created before the requested script is executed.
 
 See `CgiHttpRequest` for more details.
 
+
 - `response`
+ - `response.header`
 
 This object is created by the initially that implements header and write methods to send data back to the client.
 
 See `CgiHttpResponse` for more details.
+
 
 - `write(chunk, [encoding])`
 
 This method is an alias to `response.write(chunk, [encoding])`
 
 See `response.write(chunk, [encoding])` for more details.
+
+- `session`
+ - `session.cookies`
+ - `session.data`
 
 - `mapPath(path)`
 
